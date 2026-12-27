@@ -1,7 +1,5 @@
 from datetime import *
 
-import utils.transport
-import utils.session
 now = datetime.now()
 
 current_date = date.today()
